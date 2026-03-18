@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  @apply bg-[#f6f4ef] text-[#0b0f1a] antialiased;
+}
+
+.bg-grid {
+  background-image: radial-gradient(rgba(13, 31, 60, 0.08) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.tooltip {
+  pointer-events: none;
+}
